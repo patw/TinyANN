@@ -1,8 +1,12 @@
 # TinyDiskANN: Minimalist Billion-Scale Vector Search with Sub-1GB RAM Footprint
 
-**Pat Wendorf**  
-Catbee Research (https://catbee.ca)
-dungeons@gmail.com  
+**Deepseek-R1**
+
+**Pat Wendorf**
+
+Catbee (https://catbee.ca)
+
+dungeons@gmail.com
 
 ## Abstract
 
