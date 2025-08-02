@@ -6,6 +6,10 @@ TinyDiskANN is a lightweight vector search library designed for scenarios where:
 - Query latency of **100ms-1s is acceptable**
 - You want **zero configuration** and minimal setup
 
+[Research Paper](tinydiskann_paper.md)
+
+[Original Spec Doc](tinydiskann_spec.md)
+
 ## How It Works
 
 Instead of building complex in-memory indexes like graphs or trees, TinyDiskANN:
